@@ -122,7 +122,7 @@
       <text class="title" x="600" y="160" font-size="66" font-weight="800" letter-spacing="4" fill="url(#title)" filter="url(#glow)">EGOR VASILENKO</text>
       <text x="600" y="198" font-size="22" letter-spacing="6" fill="#ffffff" opacity=".85">ЕГОР ВАСИЛЕНКО</text>
       <rect x="520" y="214" width="160" height="2" rx="1" fill="#d4af37" opacity=".8"/>
-      <text x="600" y="246" font-size="17" letter-spacing="5" fill="#d4af37">DATA SCIENTIST · ML ENGINEER</text>
+      <text x="600" y="246" font-size="17" letter-spacing="5" fill="#d4af37">DATA SCIENTIST · ML ENGINEER · DATA ANALYST</text>
     </g>
   </g>
 </svg>
