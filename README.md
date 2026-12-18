@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="Egor Vasilenko — Data Scientist · ML Engineer · Data Analyst" />
+<img src="https://raw.githubusercontent.com/KsyLight/KsyLight/main/header.svg?v=2" width="100%" alt="Egor Vasilenko — Data Scientist · ML Engineer · Data Analyst" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=D4AF37&center=true&vCenter=true&width=640&lines=Data+Scientist+%C2%B7+ML+Engineer+%C2%B7+Data+Analyst;LLM+%C2%B7+RAG+%C2%B7+AI+Agents;Uplift+Modeling+%C2%B7+Scoring+%C2%B7+Antifraud;Product+Analytics+%C2%B7+A%2FB+Testing" alt="Typing SVG" />
 
