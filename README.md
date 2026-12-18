@@ -72,16 +72,19 @@
 
 ## Портфолио / Portfolio
 
+- [Data Science / ML Engineering](https://github.com/KsyLight/portfolio-ds-ml) — ранжирование, антифрод, LLM и ML-сервисы / ranking, fraud detection, LLMs, and ML services.
+- [Data Analytics / Product Analytics](https://github.com/KsyLight/portfolio-da-pa) — A/B-тесты, SQL и прикладные исследования / A/B testing, SQL, and applied research.
+
+### Избранные проекты / Selected projects
+
+| Проект / Project | Задача / Focus |
+| --- | --- |
+| [Avito Bootcamp](https://github.com/KsyLight/avito-bootcamp) | Ранжирование объявлений / Search ranking |
+| [Авито: автоматизированный трафик / Automated traffic detection](https://github.com/KsyLight/avito) | Классификация по поведенческим данным / Behavioral classification |
+| [Т-Банк / T-Bank](https://github.com/KsyLight/tbank_product_analyst_case) | A/B-тест формы оплаты ЖКХ / Utility bill payment A/B test |
+| [CV Analyzer](https://github.com/KsyLight/cv-analyzer-gazprom-neft) | Оценка ИИ-компетенций, 1-е место на «ProЦифру» / AI skills assessment, 1st place at ProTsifru |
+
 <div align="center">
-
-<a href="https://github.com/KsyLight/portfolio-ds-ml">
-  <img src="https://github-readme-stats.vercel.app/api/pin?username=KsyLight&repo=portfolio-ds-ml&card_width=420&bg_color=120206&title_color=d4af37&text_color=f3e3c3&icon_color=d4af37&border_color=800020" />
-</a>
-<a href="https://github.com/KsyLight/portfolio-da-pa">
-  <img src="https://github-readme-stats.vercel.app/api/pin?username=KsyLight&repo=portfolio-da-pa&card_width=420&bg_color=120206&title_color=d4af37&text_color=f3e3c3&icon_color=d4af37&border_color=800020" />
-</a>
-
-<br><br>
 
 ![GitHub Snake dark](https://raw.githubusercontent.com/KsyLight/snk/main/svg-only/dist/github-contribution-grid-snake-dark.svg)
 
