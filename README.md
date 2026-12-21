@@ -80,8 +80,8 @@
 | Проект / Project | Задача / Focus |
 | --- | --- |
 | [Музыкальные рекомендации / Music Recommendations](https://github.com/KsyLight/music-rec-research) | EASE, SASRec и LLM-переранжирование / EASE, SASRec, and LLM reranking |
+| **Uplift-моделирование при слабом перекрытии / Uplift Modeling under Weak Overlap** | Сравнение частичной рандомизации и полного RCT при выборе аудитории кампании / Partial randomization and full RCT for campaign targeting |
 | [Avito Bootcamp](https://github.com/KsyLight/avito-bootcamp) | Ранжирование объявлений / Search ranking |
-| [Авито: автоматизированный трафик / Automated traffic detection](https://github.com/KsyLight/avito) | Классификация по поведенческим данным / Behavioral classification |
 | [Т-Банк / T-Bank](https://github.com/KsyLight/tbank_product_analyst_case) | A/B-тест формы оплаты ЖКХ / Utility bill payment A/B test |
 | [CV Analyzer](https://github.com/KsyLight/cv-analyzer-gazprom-neft) | Оценка ИИ-компетенций, 1-е место на «ProЦифру» / AI skills assessment, 1st place at ProTsifru |
 
