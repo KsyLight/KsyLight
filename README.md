@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/KsyLight/KsyLight/main/header.svg?v=2" width="100%" alt="Egor Vasilenko — Data Scientist · ML Engineer · Data Analyst" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=D4AF37&center=true&vCenter=true&width=640&lines=Data+Scientist+%C2%B7+ML+Engineer+%C2%B7+Data+Analyst;LLM+%C2%B7+RAG+%C2%B7+AI+Agents;Uplift+Modeling+%C2%B7+Scoring+%C2%B7+Antifraud;Product+Analytics+%C2%B7+A%2FB+Testing" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=D4AF37&center=true&vCenter=true&width=640&lines=Data+Scientist+%C2%B7+ML+Engineer+%C2%B7+Data+Analyst;Recommender+Systems+%C2%B7+Search+Ranking;LLM+%C2%B7+RAG+%C2%B7+AI+Agents;Uplift+Modeling+%C2%B7+Scoring+%C2%B7+Antifraud;Product+Analytics+%C2%B7+A%2FB+Testing" alt="Typing SVG" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-2b0510?style=for-the-badge&logo=linkedin&logoColor=D4AF37)](https://www.linkedin.com/in/egor-vasilenko-84bbb6368/)
 [![Telegram](https://img.shields.io/badge/Telegram-2b0510?style=for-the-badge&logo=telegram&logoColor=D4AF37)](https://t.me/oknelisavroge)
@@ -72,13 +72,14 @@
 
 ## Портфолио / Portfolio
 
-- [Data Science / ML Engineering](https://github.com/KsyLight/portfolio-ds-ml) — ранжирование, антифрод, LLM и ML-сервисы / ranking, fraud detection, LLMs, and ML services.
+- [Data Science / ML Engineering](https://github.com/KsyLight/portfolio-ds-ml) — рекомендательные системы, ранжирование, антифрод и LLM / recommender systems, ranking, fraud detection, and LLMs.
 - [Data Analytics / Product Analytics](https://github.com/KsyLight/portfolio-da-pa) — A/B-тесты, SQL и прикладные исследования / A/B testing, SQL, and applied research.
 
 ### Избранные проекты / Selected projects
 
 | Проект / Project | Задача / Focus |
 | --- | --- |
+| [Музыкальные рекомендации / Music Recommendations](https://github.com/KsyLight/music-rec-research) | EASE, SASRec и LLM-переранжирование / EASE, SASRec, and LLM reranking |
 | [Avito Bootcamp](https://github.com/KsyLight/avito-bootcamp) | Ранжирование объявлений / Search ranking |
 | [Авито: автоматизированный трафик / Automated traffic detection](https://github.com/KsyLight/avito) | Классификация по поведенческим данным / Behavioral classification |
 | [Т-Банк / T-Bank](https://github.com/KsyLight/tbank_product_analyst_case) | A/B-тест формы оплаты ЖКХ / Utility bill payment A/B test |
